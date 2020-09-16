@@ -12,6 +12,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula i
 
 ## Results
 ### The Combination of the HTML tags, attributes, and classes, adding also the CSS styling capabilities gives this one-page site gallery.
+***
+* Using FlexBox
+* Inserting images 
+* Using margin and padding properties
+
+### This would be the Final Result: 
 
 
 ![final](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/FINAL.jpg?raw=true) 
@@ -21,6 +27,8 @@ In conclusion, by using the `<HTML>` tags such as, `<a>` `<img>` `<div>` `<secti
 
 ## Future Work
 In the future of this class, It is expected to improve the knowledge of the Internet programming languages such as, HTML, CSS, Javascript, and more. So that, interactive and dynamic website can be created. 
+
+
 
 ## References
 ###  W3schools https://www.w3schools.com/
