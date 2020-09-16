@@ -3,6 +3,7 @@
 ![htmlcss](https://forgeahead.io/wp-content/uploads/2015/01/logo-HTML-CSS.jpg)
 
 ## Abstract
+In the following assignment of the Class Internet Programming, a one-page web site will be developed using the HTML tags in order to create each section of the site. Then, CSS styling and its layout properties will be used in order to give a better look to the page, by adding margin, alignment to items, and background colors. 
 
 ## Introduction
 In this assignment for the **Internet Programming**, a single-page website is done. Using common HTML tags such as a, h1, section, div, and header. Also, CCS was used in order to style the HTML components and give the page a well-looking appearance, some of the CSS components used were, CSS flexbox, padding, margins, opacity, and text-align.
@@ -11,13 +12,16 @@ In this assignment for the **Internet Programming**, a single-page website is do
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
 
 ## Results
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
+### The Combination of the HTML tags, attributes, and classes, adding also the CSS styling capabilities gives this one-page site gallery.
+
+
+![final](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/FINAL.jpg?raw=true) 
 
 ## Conclusion
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
 
 ## Future Work
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
+In the future of this class, It is expected to improve the knowledge of the Internet programming languages such as, HTML, CSS, Javascript, and more. So that, interactive and dynamic website can be created. 
 
 ## References
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
+###  W3schools https://www.w3schools.com/
