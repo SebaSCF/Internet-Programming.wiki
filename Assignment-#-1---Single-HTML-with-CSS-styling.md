@@ -1,4 +1,3 @@
-# Assignment # 1 - Single HTML page with CSS styling.
 
 ![htmlcss](https://forgeahead.io/wp-content/uploads/2015/01/logo-HTML-CSS.jpg)
 
