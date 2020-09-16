@@ -17,7 +17,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula i
 ![final](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/FINAL.jpg?raw=true) 
 
 ## Conclusion
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
+In conclusion, by using the `<HTML>` tags such as, `<a>` `<img>` `<div>` `<section>`and `<header>`, accompanied with the **CSS Flex Box, Layout Properties and Styling properties**, a short size gallery was achieved, where users are able to even click the image and see it at its original size.
 
 ## Future Work
 In the future of this class, It is expected to improve the knowledge of the Internet programming languages such as, HTML, CSS, Javascript, and more. So that, interactive and dynamic website can be created. 
