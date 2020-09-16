@@ -11,9 +11,15 @@ In this assignment for the **Internet Programming**, a single-page website is do
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
 
 ## Results
+
 ### The Combination of the HTML tags, attributes, and classes, adding also the CSS styling capabilities gives this one-page site gallery.
 ***
 * Using FlexBox
+Where the `<div>` is assigned with the class **flex-m** referring to the main flex display
+![HTMLFLEX](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/Flexbox1.jpg?raw=true)
+
+![CSSFlex](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/CSSFlex.jpg?raw=true)
+
 * Inserting images 
 * Using margin and padding properties
 
