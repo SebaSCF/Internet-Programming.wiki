@@ -15,9 +15,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula i
 ### The Combination of the HTML tags, attributes, and classes, adding also the CSS styling capabilities gives this one-page site gallery.
 ***
 * Using FlexBox
-Where the `<div>` is assigned with the class **flex-m** referring to the main flex display
+Where the `<div>` is assigned with the class **flex-m** referring to the main flex display, and **f-child** as the element inside our flex. Thus, the images are inserted with the `<img>` tag and complete the layout with the pictures. Each `<div>` will represent a row images.
 ![HTMLFLEX](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/Flexbox1.jpg?raw=true)
 
+* CSS properties
+The main of the flex`<div>` is assigned with the **Display: flex** property in order to enable flexbox for all the items. However, it is needed to set our items with **flex: 1;** in order to activate our item's flex property.
 ![CSSFlex](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/CSSFlex.jpg?raw=true)
 
 * Inserting images 
