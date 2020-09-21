@@ -8,14 +8,46 @@ In the following assignment of the **Class Internet Programming**, a one-page we
 In this assignment for the **Internet Programming**, a single-page website is done. Using common HTML tags such as a, h1, section, div, and header. Also, CCS was used in order to style the HTML components and give the page a well-looking appearance, some of the CSS components used were, CSS flexbox, padding, margins, opacity, and text-align.
 
 ## Methodology
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras porttitor ligula in ante bibendum efficitur. Praesent mauris lorem, venenatis at tortor nec, eleifend pellentesque leo. 
+### Tools used for Development 
+**Visual Studio Code**
+**Google Chrome**
+**W3Schools**
+### Programming Languages
+* HTML
+* CSS
 
+### System Requirements
+
+### Browsers
+* Apple Safari 7 or later
+* Google Chrome 50 or later
+* Microsoft Edge
+* Microsoft Internet Explorer 11
+Mozilla Firefox 35 or later
+### Operating systems
+* Windows 10
+* Windows Phone 10
+* Windows 8.1
+* Windows 8 Pro and Enterprise (32-bit and 64-bit editions)
+* Windows 7 Service Pack 1 (32-bit and 64-bit editions)
+* Windows Server 2008 R2
+* Windows Server 2012 R2
+* Windows Server 2016
+* Mac OS X 10.8 and later
+* iOS (latest version)
+* Android (latest version)
+
+### Data Used
+Images used from Google Images intended for educational use. 
+
+### Purpose of the development
+The purpose of the project is to understand and practice web programming languages, which are HTML and CSS. Also, Learn the different tags of HTML and CSS properties.
 ## Results
 
 ### The Combination of the HTML tags, attributes, and classes, adding also the CSS styling capabilities gives this one-page site gallery.
 ***
-* Using margin and padding properties
-Margin and padding properties on the whole page so there is no margin and padding properties on the overall website and can be assigned through different classes.
+* Using margin, font, and padding properties
+Margin and padding properties on the whole page so there is no margin and padding properties on the overall website and can be assigned through different classes. Lastly, a font is assigned to the whole page using the `font-family:` property. ![Overallimg](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/OverallPageScreenShot.jpg?raw=true)
 
 
 
