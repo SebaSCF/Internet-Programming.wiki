@@ -9,9 +9,9 @@ In this assignment for the **Internet Programming**, a single-page website is do
 
 ## Methodology
 ### Tools used for Development 
-**Visual Studio Code**
-**Google Chrome**
-**W3Schools**
+* **Visual Studio Code**
+* **Google Chrome**
+* **W3Schools**
 ### Programming Languages
 * HTML
 * CSS
