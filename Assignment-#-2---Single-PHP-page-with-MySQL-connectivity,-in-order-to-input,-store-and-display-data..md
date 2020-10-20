@@ -1,4 +1,4 @@
-
+![php1](https://icon2.cleanpng.com/20180904/beh/kisspng-logo-image-computer-icons-php-portable-network-gra-william-davies-meng-mongodb-5b8e9698579fb9.4438220615360713203589.jpg)
 ## Abstract
 In the following assignment of the **Class Internet Programming**, a one-page web site will be developed using the HTML and PHP in order to create an input that can be taken to a MySQL database in order to store and display the data in the website. Then, CSS styling and its layout properties will be used in order to give a better look to the page, by adding margin, and alignment to items.
 ## Introduction
@@ -75,16 +75,19 @@ The following code helps us to link our website with MySQL, so we can store the 
 * Passing the data from the forms to the database. 
 The following code defines the variables of each input, then inserts it, into the MySQL database, and then finishing leaving a message to the user, stating that everything is completed.
 ![rsponse](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%232/Documentation/Screenshots/SharedScreenshot7.jpg?raw=true)
+
+* Lastly, all the data recorded is displayed on the website.
+The following code creates a table using HTML tags. Then, using PHP, we check the rows of data we have stored in the database, which will later be printed if there is data if there is not, a message will tell **no data** to the user.
+![prnti](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%232/Documentation/Screenshots/SharedScreenshot8.jpg?raw=true)
 ### This would be the Final Result: 
+![finalx](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%232/Documentation/Screenshots/SharedScreenshot10.jpg?raw=true)
 
-
-![final](https://github.com/SebaSCF/Internet-Programming/blob/master/Assignment%231/Documentation/Screenshots/FINAL.jpg?raw=true) 
 
 ## Conclusion
-In conclusion, by using the `<HTML>` tags such as, `<a>` `<img>` `<div>` `<section>`and `<header>`, accompanied with the **CSS Flex Box, Layout Properties and Styling properties**, a short size gallery was achieved, where users are able to even click the image and see it at its original size.
+In conclusion, by using the `<HTML>` tags, accompanied with the **CSS Styling properties**, and the **PHP** language capability with MySQL server, a website app that records user information and be displayed was able to be created.
 
 ## Future Work
-In the future of this class, It is expected to improve the knowledge of the Internet programming languages such as, HTML, CSS, Javascript, and more. So that, interactive and dynamic website can be created. 
+In the future of this class, It is expected to improve the knowledge of Internet programming languages such as, HTML, CSS, Javascript, PHP and AJAX, and more. So that, interactive and dynamic website can be created. 
 
 
 
